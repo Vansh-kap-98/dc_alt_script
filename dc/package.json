@@ -1,0 +1,24 @@
+{
+  "name": "discord-automated-bumper",
+  "version": "1.0.0",
+  "description": "Automated Discord bump bot with web control panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "bot": "node bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "debug": "^4.4.3",
+    "discord.js-selfbot-v13": "^3.4.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "puppeteer": "^25.1.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
